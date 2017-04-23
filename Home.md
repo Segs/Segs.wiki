@@ -1,13 +1,12 @@
+## Welcome to the SEGS wiki!
 
 ### SEGS Development Page
 
----
-* [[Results of forum design workshops|DesignWorkshop]]
-* [[Server design|ServerDesign]] - actual, and change proposals.
-* [[Server implementation|ServerImplementation]] - Questions answers proposals [[Beast|ServerDesign]] slaying manual.
-* [[Ideas for the future of the project|IdeasForTheFutureOfProject]] - let your imagination run wild.
-* [[City of Knowledge|CityOfKnowledege]] - what does this packet do ?, where is that npc/badge ? Share what you know. 
-* [[Being a good shepherd|ServerHerding]] - How to tend to your flock of superhero servers.
-* [[The Team|TeamMembersPages]] - Personal pages of team-members.
-* [[The Server license|LicenseIssues]] - Here we have our current licenses.
----
+* [[Design Workshops]] - Results of forum design workshops
+* [[Server Design]] - Actual/change proposals
+* [[Server Implementation]] - Questions/answers/proposals and [[Server Design]] (Beast-slaying manual)
+* [[Future Emulator Ideas]] - Let your imagination run wild.
+* [[City of Knowledge]] - What does this packet do? Where is that NPC/badge? Share what you know.
+* [[Server Herding]] - Being a good shepherd and how to tend to your flock of superhero servers
+* [[The Team]] - Team member information
+* [[License Issues]] - Current licenses
