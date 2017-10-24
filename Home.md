@@ -2,6 +2,7 @@
 
 ### SEGS Development Page
 
+* [[Important Files and Directories]]
 * [[Design Workshops]] - Results of forum design workshops
 * [[Server Design]] - Actual/change proposals
 * [[Server Implementation]] - Questions/answers/proposals and [[Server Design]] (Beast-slaying manual)
