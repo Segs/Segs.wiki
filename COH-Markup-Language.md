@@ -1,6 +1,7 @@
 CoH markup is similar to HTML and is formatted using angle-bracket enclosed tags.
 Tags can have attributes modifying the way they look.
 Below is the list of known tags:
+note: attributes are given as { ATTRIBUTE_NAME, ATTRIBUTE_DEFAULT_VALUE}
 
 * tag ```<b>```
 * tag ```<i>```
