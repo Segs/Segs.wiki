@@ -28,3 +28,11 @@ Below is the list of known tags:
 * tag ```<nolink>```
 
 All ```color``` attribute should take https://www.w3.org/TR/css3-color/#svg-color names as values, or simple hex values encoded as ```#123456```
+Supported font ```face``` attributes:
+* "redcircle" or "title"
+* "verdana-bold" or "heading"
+* "verdana" or "body"
+* "courier" or "monospace" or "mono"
+* "small"
+* "computer"
+* anything else will set default font (verdana 14pt)
