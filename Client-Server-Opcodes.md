@@ -1,5 +1,7 @@
 ## Auth
-
+| Packet Type | Opcode |
+|-------------|--------|
+| | |
 
 ## Chat
 | Packet Type | Opcode |
