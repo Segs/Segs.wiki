@@ -1,3 +1,18 @@
+## Auth
+
+
+## Chat
+| Packet Type | Opcode |
+|-------------|--------|
+|CHAT_PRIVATE|7|
+|CHAT_TEAM|8|
+|CHAT_SuperGroup|9|
+|CHAT_Broadcast|0xB|
+|CHAT_Request|0xC|
+|CHAT_Friend|0xD|
+|CHAT_Admin|0xE|
+
+## General
 | Packet Type | Opcode |
 |-------------|--------|
 |COMM_CONTROLCOMMAND|0x00|
