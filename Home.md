@@ -10,4 +10,3 @@
 * [[City of Knowledge]] - What does this packet do? Where is that NPC/badge? Share what you know.
 * [[Server Herding]] - Being a good shepherd and how to tend to your flock of superhero servers
 * [[The Team]] - Team member information
-* [[License Issues]] - Current licenses
