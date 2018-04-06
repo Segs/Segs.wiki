@@ -1,7 +1,8 @@
 ----
     Current contributors
 
-* Fork
+* [broxen](https://github.com/broxen/)
+* [erpmario](https://github.com/erpmario/)
 * [[ldilley]]
 * [[nemerle]]
 
@@ -12,4 +13,6 @@
 
 * [[SilverJohn]]
 * [[Darawk]]
+* Fork
+* Catvir
 * rz950
