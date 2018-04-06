@@ -12,8 +12,8 @@
 
     Past contributors
 
-* [[SilverJohn]]
+* Catvir
 * [[Darawk]]
 * Fork
-* Catvir
 * rz950
+* [[SilverJohn]]
