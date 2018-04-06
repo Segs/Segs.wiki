@@ -26,3 +26,8 @@ Those are essential functions for standalone administration tool collected at: h
 6. -> Might be problematic as for ow we only know how to send an error message, that will kick user back to login prompt.. not very MOTD'y :)
 
 7. -> That will need lots of game infrastructure to be in-place before implementation.
+
+## Other Ideas
+LuaSocket or QtSocket program for self-service web-based account creation?
+
+Allow interfacing with remote management utility by other processes such as cron to automate weekly restarts for example.
