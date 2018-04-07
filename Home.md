@@ -2,6 +2,7 @@
 
 ### SEGS Development Page
 
+* [[FAQ]]
 * [[Important Files and Directories]]
 * [[Design Workshops]] - Results of forum design workshops
 * [[Server Design]] - Actual/change proposals
