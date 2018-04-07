@@ -1,5 +1,3 @@
-# FAQ
-
 ## General
 
 ### What is SEGS?
