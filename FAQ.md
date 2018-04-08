@@ -43,6 +43,16 @@ We are currently working on our own client and do not distribute any commercial 
 Join [Discord](https://discord.segs.io/) and/or [IRC](irc://irc.segs.io/segs) and/or the [forums](https://forum.segs.io/).
 
 ### I am not a programmer. How can I contribute?
-Run SEGS, hunt for bugs, [submit issues and feature requests](https://github.com/Segs/Segs/issues), contribute documentation on [the wiki](https://github.com/Segs/Segs/wiki), be a cheerleader, and be active on [Discord](https://discord.segs.io/) and/or [IRC](irc://irc.segs.io/segs) and/or the [forums](https://forum.segs.io/).
+Run SEGS, hunt for bugs, [submit issues and feature requests](https://github.com/Segs/Segs/issues), contribute documentation on [the wiki](https://github.com/Segs/Segs/wiki), be a cheerleader, and be active on [Discord](https://discord.segs.io/) and/or [IRC](irc://irc.segs.io/segs) and/or the [forums](https://forum.segs.io/). There are also usually [non-programming](https://github.com/Segs/Segs/labels/non-programmer) or even [beginning programming](https://github.com/Segs/Segs/labels/good%20first%20issue) tasks referenced in the issues.
+
+### What network ports does SEGS utilize?
+2106 (TCP), 7002 (UDP), and 7003 (UDP)
+
+### How can I browse the database?
+We recommend [SQLiteBrowser](http://sqlitebrowser.org/) to browse the segs and segs_game databases. You can also use `sqlite3` much like `sqlplus` or other CLI query programs. [Here](https://www.sqlite.org/cli.html) is more information on the CLI client.
+
+## Components (AuthServ, MapServ, GameServ, etc.)
+
+## Utilities (dbtool, piggtool, SLAV, etc.)
 
 ## ToDo: More categories and Q&As to follow...
