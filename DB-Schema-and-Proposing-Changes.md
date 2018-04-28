@@ -11,7 +11,7 @@ As a rule, SEGS attempts to use scripts for configuration and server-side data w
 The current database schema is v4.0. SEGS is using [dbdesigner.net](http://dbdesigner.net) to cooperatively work on database schema changes.
 
 ### `segs` database
-![segs database](https://github.com/Segs/Segs/blob/master/Projects/CoX/Data/segs_dbschema.png)
+![segs database](http://doxy.segs.io/images/dump/dbschema/segs_dbschema.png)
 
 ### `segs_game` database
-![segs_game database](https://github.com/Segs/Segs/blob/master/Projects/CoX/Data/segs_game_dbschema.png)
+![segs_game database](http://doxy.segs.io/images/dump/dbschema/segs_game_dbschema.png)
