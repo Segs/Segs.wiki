@@ -1,7 +1,7 @@
 
 Load and use map scenegraph
 
-Persistent NPCs
+Persistent NPCs:
 + spawned, positioned and rotated correctly
 **note** only static mapping between scene-graph names and npc costumes is provided ( and only for Outbreak map)
 
