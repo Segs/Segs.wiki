@@ -26,6 +26,9 @@ MapViewer:
 Piggtool:
 + now knows where to put files ( data directory ) and can be convinced to put them elsewhere
 
+DBTool:
++ Now supports account creation via: `adduser -l <username> -p <password> -a <access_level>`
++ MySQL support
 
 Bug fixes:
 
