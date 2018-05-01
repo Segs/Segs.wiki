@@ -1,3 +1,7 @@
+# Needs Update!
+This page desperately needs an update!
+For now, look here: https://segs.nemerle.eu/forumz/viewtopic.php?f=4&t=8807
+
 ### Linux/Unix Install:
 
 <pre>
