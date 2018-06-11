@@ -2,7 +2,7 @@
 
 ## Map Instance Scripts
 
-When a map instance starts, scripts located within the associated map's directory are loaded. Functions within these scripts have access to global `client` variable of type `MapClientSession`. This global represents the client session for the specific invocation. 
+When a map instance starts, scripts located within the associated map's directory are loaded. Functions within these scripts have access to a global `client` variable of type `MapClientSession`. This global represents the client session for the specific invocation. 
 
 Currently, two scripts are loaded in this manner:
 
@@ -10,7 +10,7 @@ Currently, two scripts are loaded in this manner:
 
 **plaques.lua**  - This script must contain a definition for a `plaque_visited` function. The plaque_visited function receives a hash indicating a plaque name. 
 
-### 'Client' variable
+### 'Client' Variable
 
 The following methods are available from the MapClientSession class for use in LUA scripts via the global 'client' variable:
 
