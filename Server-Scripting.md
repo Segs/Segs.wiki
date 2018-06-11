@@ -1,22 +1,22 @@
-## Script categories
+# Script categories
 
-### Map instance
+## Map Instance Scripts
 
-Scripts that are loaded on instance startup, from the given map's directory :
-* locations.lua - should contain a definition of a `location_visited` function
-* plaques.lua  - should contain a definition of a `plaque_visited` function
-When called functions have access to global `client` variable, of type `MapClientSession`. This global is the client session that this invocation is for.
-The functions receive a location name hash.
+When a map instance starts, scripts located within the associated map's directory are loaded. Functions within these scripts have access to global `client` variable of type `MapClientSession`. This global represents the client session for the specific invocation. 
 
-***
+Currently, two scripts are loaded in this manner:
 
-Methods available within lua context:
+**locations.lua** - This script must contain a definition for a `location_visited` function. The location_visited function receives a hash indicating the location name. 
 
-class: `MapClientSession`
+**plaques.lua**  - This script must contain a definition for a `plaque_visited` function. The plaque_visited function receives a hash indicating a plaque name. 
 
-methods:
-* `admin_chat_message`
-* `simple_dialog(string dialog_text)`
+### 'Client' variable
+
+The following methods are available from the MapClientSession class for use in LUA scripts via the global 'client' variable:
+
+**admin_chat_message**
+
+**simple_dialog(string dialog_text)**
 
 
 
