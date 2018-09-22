@@ -13,4 +13,9 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [x] Login and AuthServer
 - [x] Character Creation
 - [x] Chat System
+- [x] Inspiration tray and enhancement tray
+- [x] Inspiration tray size changes based on level
+- [x] Preliminary PowerSet Support
+- [x] Trade between players of enhancements, inspirations and inf!
+- [x] AFK warnings and auto logout, time customizable 
 - [x] and sooo much more!
