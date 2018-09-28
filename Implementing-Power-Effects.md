@@ -1,7 +1,7 @@
 _Work in progress, feel free to suggest changes, ways that things would work better, real code instead of pseudocode, massive problems that I overlooked..._
 
 Some suggested reading for how powers worked:
-* [Wiki page on Limits](https://paragonwiki.com/wiki/Limits) - Useful for attribite numbers
+* [Wiki page on Limits](https://paragonwiki.com/wiki/Limits) - Useful for attribute numbers
 * [Player made Classes.xls](http://web.archive.org/web/20090321043524/http://home.comcast.net/~ksonnad/classes.xls) - attributes as they change per level, not sure if there's any data we don't have, but it's interesting.
 * [Archive version of RedToMax's city of data](http://web.archive.org/web/20140821064801/http://tomax.cohtitan.com/data/powers/powerset.php?id=Blaster_Ranged.Assault_Rifle) - Some links don't work, can't scale by level, but a lot of values for powers at level 50
 * **[Player Guide to Power Data](http://web.archive.org/web/20120904212849/http://boards.cityofheroes.com/showthread.php?p=264636) Numbers and formulas**
@@ -15,6 +15,4 @@ Some suggested reading for how powers worked:
 ***
 
  The base_values would have to be stored for every power, and every effect that the power changes.
- *  So a Json/Lua file containing every power in the same structure as powers.bin, so it can be accessed in parallel to other stats, like range.
- * effects stored something like `"brawl": [damage: [value: 5.0, damagetype: smashing]]` or `healing[value: 20]`
- * buffs could be stored in these effects as well `buff: [attribute: meleedefense, value: 3.5, duration: 30]`
+ 
