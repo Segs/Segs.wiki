@@ -1,4 +1,5 @@
 ## General
+Test change for Atom feed in Discord
 
 ### What is SEGS?
 SEGS is the Super Entity Game Server. The project provides facilities for accounting, administration, authentication, authorization, logging, inter-component communication, storage, and more. The primary goal is to allow end-users to interface with SEGS using custom game clients. We also aim to support several other popular games. See [our wiki](https://github.com/Segs/Segs/wiki) for more details.
