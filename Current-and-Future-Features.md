@@ -9,13 +9,23 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [Issues labeled `enhancement`](https://github.com/Segs/Segs/labels/enhancement)
 - [Issues labeled `wishlist`](https://github.com/Segs/Segs/labels/wishlist)
 
-## Implemented Features
+## Current Features of [v0.5.0 The Unsilencer](https://github.com/Segs/Segs/releases/tag/v0.5.0))
 - [x] Login and AuthServer
 - [x] Character Creation
 - [x] Chat System
+- [x] NPC Spawns
+- [x] SEGSAdmin for easier server setup
+
+## In the upcoming v0.6.0 Outbreak
 - [x] Inspiration tray and enhancement tray
 - [x] Inspiration tray size changes based on level
 - [x] Preliminary PowerSet Support
 - [x] Trade between players of enhancements, inspirations and inf!
-- [x] AFK warnings and auto logout, time customizable 
-- [x] and sooo much more!
+- [x] AFK warnings and auto logout, time customizable
+- [x] Movement between maps
+- [x] Contact dialog from LUA
+
+## In later updates
+
+- [ ] Missions
+- [ ] and sooo much more!
