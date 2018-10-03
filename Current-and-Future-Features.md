@@ -9,7 +9,7 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [Issues labeled `enhancement`](https://github.com/Segs/Segs/labels/enhancement)
 - [Issues labeled `wishlist`](https://github.com/Segs/Segs/labels/wishlist)
 
-## Current Features of [v0.5.0 The Unsilencer](https://github.com/Segs/Segs/releases/tag/v0.5.0))
+## Current Features of [v0.5.0 The Unsilencer](https://github.com/Segs/Segs/releases/tag/v0.5.0)
 - [x] Login and AuthServer
 - [x] Character Creation
 - [x] Chat System
@@ -19,11 +19,17 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 ## In the upcoming v0.6.0 Outbreak
 - [x] Inspiration tray and enhancement tray
 - [x] Inspiration tray size changes based on level
+- [x] DEF, HP, and END inspirations now do their thing
 - [x] Preliminary PowerSet Support
 - [x] Trade between players of enhancements, inspirations and inf!
 - [x] AFK warnings and auto logout, time customizable
 - [x] Movement between maps
 - [x] Contact dialog from LUA
+- [x] Added calls from C++ into lua for entity_interact and on_dialog_button
+- [x] Leveling from command and gaining exp, which unlocks powers and increases HP
+- [x] Hit point regeneration and Endurance recovery
+- [x] Initial work on Buffs sent to client
+- [x] Improvements on movement
 
 ## In later updates
 
