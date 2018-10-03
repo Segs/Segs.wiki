@@ -35,19 +35,51 @@ You can then use the `id` received from the server to determine what was clicked
 
 Here are a list of current functions that are available to call from Lua.
 
-`MapClientSession.simple_dialog(client, StringToShow)`
+`MapClientSession.simple_dialog(client, string messageToShow)`
 
-> This call shows a simple dialog box with an OK button. `Client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `StringToShow` is a string with the message you want to display.
+> This call shows a simple dialog box with an OK button. `Client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `messageToShow` is a string with the message you want to display.
 
-`MapClientSession.contact_dialog(client, smlxToShow, responsesString, contactHashesString)`
-> This call shows the contact dialog box. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `smlxToShow` is a string with message the smlx markup CoX uses. Check out the example in the documentation more detail. `responsesString` is a string with all the text for the response options at the bottom of the contact dialog box. Separate them with a ','. In the future, we would likely allow a table to be sent with this data.
-> `contactHashesString` is a string containing a number to be sent when each response is clicked. So you know what was clicked. Separate them with a ','. In the future, we would likely allow a table to be sent with this data.
+`MapClientSession.contact_dialog(client, string smlxToShow, table buttons)`
+> This call shows the contact dialog box. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `smlxToShow` is a string with message the smlx markup CoX uses. Check out the example in the documentation more detail. `buttons` is a Lua Table with the string for each button followed by the string for the button value when clicked. 
+
+**Example Buttons Table**
+> buttons {
+>    button1 ={"Ask about available missions","CONTACTLINK_MISSIONS" },
+>    button2 = {"Ask about this contact","CONTACTLINK_ABOUT"},
+>    button3 = {"",""},
+>    button4 = {"Leave","CONTACTLINK_BYE"}
+>  }
+
+
+
 
 `MapClientSession.close_dialog(client)`
 > This call closes the open dialog. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`.
 
-`MapClientSession.browser(client, smlxToShow)`
+`MapClientSession.browser(client, string smlxToShow)`
 > This call shows a browser dialog box. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `smlxToShow` is a string with message the smlx markup CoX uses. Check out the example in the documentation more detail. 
+
+`Character.giveXp(client, int xp)`
+> This call gives the character XP. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `xp` is an int with the XP to give.
+
+`Character.giveDebt(client, int debt)`
+> This call gives the character debt. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `debt` is an int with the debt to give.
+
+`Character.giveHp(client, float hp)`
+> This call gives the character HP. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `hp` is an float with the HP to give.
+
+`Character.giveEnd(client, float end)`
+> This call gives the character endurance. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `end` is an float with the endurance to give.
+
+`Character.giveInf(client, int inf)`
+> This call gives the character influence. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `inf` is an int with the influence to give.
+
+`Character.giveInsp(client, string inspirationName)`
+> This call gives the character influence. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `inspirationName` is an string with the name of the inspiration to give.
+
+`Character.giveEnhancement(client, string enhancementName)`
+> This call gives the character influence. `client` is an MapClientSession that the server needs to show the message. By default use the current global variable `client`. `enhancementName` is an string with the name of the enhancement to give.
+
 
 ### More info
 
