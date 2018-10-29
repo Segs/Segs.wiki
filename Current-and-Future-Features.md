@@ -16,7 +16,7 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [x] NPC Spawns
 - [x] SEGSAdmin for easier server setup
 
-## In the upcoming v0.6.0 Outbreak
+## Current Features of v0.6.0 Outbreak
 - [x] Inspiration tray and enhancement tray
 - [x] Inspiration tray size changes based on level
 - [x] DEF, HP, and END inspirations now do their thing
@@ -30,8 +30,16 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [x] Hit point regeneration and Endurance recovery
 - [x] Initial work on Buffs sent to client
 - [x] Improvements on movement
+- [x] Respawn at hospital 
+- [x] Door Animations
+- [x] Improvements on SEGSAdmin
 
 ## In later updates
-
-- [ ] Missions
+- [ ] AI
+- [ ] Better Combat
+- [ ] Better Missions
+- [ ] More server tools
 - [ ] and sooo much more!
+
+## Much later
+- [ ] All content from issue 2-24, including villains, other powersets, etc
