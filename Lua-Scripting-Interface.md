@@ -9,7 +9,7 @@ For example, Outbreak would be `DefaultMapInstances\City_00_01`
 
 There are 3 scripts that are needed. (**locations.lua**, **entities.lua** and **plaques.lua**)
 
-The server will run the script files when you player loads into the zone and call functions on specific events.
+The server will run the script files when a player loads into the zone and call functions on specific events.
 You will need to create the following functions to catch these server events in your scripts.
 
 **locations.lua**
