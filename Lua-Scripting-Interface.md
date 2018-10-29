@@ -7,7 +7,7 @@ The server currently supports Lua scripting for dialog windows. This allows for 
 You can tie in your own scripts by simply creating the script files in the `DefaultMapInstances\[ZoneFolder]`.
 For example, Outbreak would be `DefaultMapInstances\City_00_01`
 
-Their are 3 scripts that are needed. (**locations.lua**, **entities.lua** and **plaques.lua**)
+There are 3 scripts that are needed. (**locations.lua**, **entities.lua** and **plaques.lua**)
 
 The server will run the script files when you player loads into the zone and call functions on specific events.
 You will need to create the following functions to catch these server events in your scripts.
