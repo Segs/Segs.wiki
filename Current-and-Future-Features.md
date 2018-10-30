@@ -33,6 +33,7 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [x] Respawn at hospital 
 - [x] Door Animations
 - [x] Improvements on SEGSAdmin
+- [x] Emails (partially)
 
 ## In later updates
 - [ ] AI
