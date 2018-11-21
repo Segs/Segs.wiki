@@ -1,34 +1,45 @@
-_Work in progress, feel free to suggest changes, ways that things would work better, real code instead of pseudocode, massive problems that I overlooked..._
+## Why aren't the powers working in SEGS?
+The data we have from the issue 1 client has some of the information about powers, such as the level requirements, endurance cost, etc. What we don't have is the power effects, what the power actually does to the target(s).
+## Where can we see what is currently in the power data?
+You would need to use a piggtool and a bin converter to turn the data files into a readable format.
 
-Some suggested reading for how powers worked:
-* [Wiki page on Limits](https://paragonwiki.com/wiki/Limits) - Useful for attribute numbers
-* [Player made Classes.xls](http://web.archive.org/web/20090321043524/http://home.comcast.net/~ksonnad/classes.xls) - attributes as they change per level, not sure if there's any data we don't have, but it's interesting.
-* [Archive version of RedToMax's city of data](http://web.archive.org/web/20140821064801/http://tomax.cohtitan.com/data/powers/powerset.php?id=Blaster_Ranged.Assault_Rifle) - Some links don't work, can't scale by level, but a lot of values for powers at level 50
-* **[Player Guide to Power Data](http://web.archive.org/web/20120904212849/http://boards.cityofheroes.com/showthread.php?p=264636) Numbers and formulas**
+## Where can find what is NOT in powers?
+ [Archive version of RedToMax's city of data](http://web.archive.org/web/20140821064801/http://tomax.cohtitan.com/data/powers/) has some good info, the power effects are everything on the right. The numbers are locked at level 50 for the archive. Mids has even better detail, but you have to go though the advanced menu to find the power effects for each power.
+## Where can we see what is needed by the code?
+The section called [StoredAttribMod](https://github.com/Segs/Segs/blob/develop/Projects/CoX/Common/GameData/power_definitions.h), we will want most of that filled out. [Breakdown of what's specifically needed.](https://github.com/Segs/Segs/wiki/Power-Effect-Breakdown)
 
 ***
-## Things still needed to get powers 100% working:
+## Things still needed:
 
 ### Values scaling by level:
-1. If I'm reading that last guide correctly, the effects of power are `base_value x level_modifier x archetype_modifier`
+1. The effects of power are `base_value x level_modifier x archetype_modifier`
 * Looks like Charclassdata: Classmoddata: ModTable: Melee_damage: goes from 10 to 55, which matches redtomax, but it's negative for some reason? So that value x base_value
 * modifiers for other effects are listed, that effects the duration IIRC (and knockback mag since it doesn't have a duration) 
 
 ### Enhancements
-1. Still need values, enhancement.json maybe?
-1. Values do not seem to be recorded anywhere, scale based on level
 1. Powers have "BoostsAllowed" value that need to be line up to enhancement types.
-1. each power owned has to track total bonuses, so when there is an accuracy check it will pull the power's enhance value
+1. read base values from power data
+1. each power owned has to track total bonuses, so when there is an accuracy check it will pull the power's enhance value, etc.  keep a "parseattrib" for the power, gets recalculated every level
+1.   multiply scaling based on level difference / scaling value
 
-### Power activation
-1. the later part of usePower() needs to a separate function
-1. Active queue calling usepower instead of directly, on_activate_power will do the queuing part.
-1. AOE search within a radius, call that function on valid targets
-1. on_activate_power_at_location needs to check for teleports, spawn entities, and AOE 
+### Power queues
+1. bool "is actively casting" which prevents movement, counts down the cooldown of the first power in the queue, and then fires it off. When it's not set, and there is a power queued, check for range, and recharge state, and if both true, set the flag.
+1. default power checked if queue is empty the same way
+1. Auto powers should load when you log in, and when you buy the power (with access to entities in addpower this would be easy).
+1. Delayed/ repeat effects (add a queue on targets for effects, calls doeffect directly).
 
-### Buffs
-1. When a buff enters the time queue, add to stats, when the time runs out, reverse the stats
-1. Toggles would be a bit more complex
-1. Use the modified stats + Enhancement values in checks such as accuracy
+### Buffs + stuff
+1. will need to separate out CC since it can have different duration, especially when enhanced. Plus, sleep cancels on damage so that buff would have to go away.
+1. this list of [attributes](https://github.com/Segs/Segs/wiki/attributes)
+1. Cone limiting targets by an arc.
+1. Knockback/repel effects.
+1. Damage/defense types used for hit checks and damage calculations.
+1. Power data loaded from a file.
+1. Spawn powers require basic AI, which is a whole 'nother ball of yarn.
 
 ### Animations and FX
+waiting on https://github.com/Segs/Segs/pull/674
+## More reading:
+* [Wiki page on Limits](https://paragonwiki.com/wiki/Limits) 
+* [Player made Classes.xls](http://web.archive.org/web/20090321043524/http://home.comcast.net/~ksonnad/classes.xls) - attributes as they change per level, not sure if there's any data we don't have, but it's interesting.
+* [Player Guide to Power Data](http://web.archive.org/web/20120904212849/http://boards.cityofheroes.com/showthread.php?p=264636) Numbers and formulas**
