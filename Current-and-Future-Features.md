@@ -89,6 +89,33 @@ Trade between players of enhancements, inspirations and inf!
 - [x] Task Status List Remove Teammates (pkt 47)
 - [x] Task Detail (pkt 75)
 
+#### Powers
+- [x] Grant Starting Powers
+- [x] Grant Inherent Powers
+- [x] Grant Temporary Powers at Creation (required by client)
+- [x] Grant Starting Inspirations
+- [x] Load/Save to Database, includes Powers Tray, Enhancements, Inspirations, Owned Powers
+- [x] Handle Using/Moving/Trashing Inspirations, Enhancements, Powers
+- [x] Handle Adding new Powers
+- [x] Combining, Slotting, and Trashing Enhancements
+- [x] Allow starting powers to be configured via settings.cfg
+- [x] Allow starting inspirations to be configured via settings.cfg
+- [x] Optimize vInspirations per #524 
+- [x] Properly handle `$$` in commands sent to server (split to new command)
+- [x] Fix Powers Template to use pointer to global data instead - implemented in #526
+- [x] Fully handle Leveling Up and awarding new powers/etc. -- implemented in #598
+- [x] Properly consider PowerType from m_power_tpl when using powers -- implemented in #599
+- [x] Properly consider Range from m_power_tpl when using powers -- implemented in #599
+- [x] Properly consider TargetTypes allowed from m_power_tpl when using powers -- implemented in #599
+- [x] Active Powers Queue -- in #598
+- [x] Recharge Timers -- in #598
+- [x] Merge #495 for preliminary powers support!
+- [x] This issue should be added to #519
+- [x] Fix Powers Template to use pointer to global data instead #526
+- [x] Optimize vInspirations #524
+- [x] Recover End and HP over time (Recovery and Regeneration) -- in #598
+- [x] Stance Mode (needs research; this changes on power use) -- in #615 
+
 ## Features of [v0.5 The Unsilencer](https://github.com/Segs/Segs/releases/tag/v0.5.0)
 - [x] Login and AuthServer
 - [x] Character Creation
