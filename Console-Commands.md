@@ -12,9 +12,19 @@ For any command with [value] listed, replace with the value you want. The bracke
     <th>Example</th>
   </tr>
   <tr>
+    <td>/respec</td>
+    <td>Start respec.</td>
+    <td>/respec</td>
+  </tr>
+  <tr>
     <td>/setCombatLevel [value]</td>
     <td>Sets your Combat Level to the stated value.</td>
     <td>/setCombatLevel 10</td>
+  </tr>
+  <tr>
+    <td>/setCustomTitles</td>
+    <td>Set your titles manually.</td>
+    <td>unknown</td>
   </tr>
   <tr>
     <td>/setDebt [value]</td>
@@ -42,12 +52,20 @@ For any command with [value] listed, replace with the value you want. The bracke
     <td>/setLevel 10</td>
   </tr>
   <tr>
+    <td>/setSpecialTitle</td>
+    <td>Set your Special title.</td>
+    <td>unknown</td>
+  </tr>
+  <tr>
     <td>/setXP [value]</td>
     <td>Sets your XP to the stated value.</td>
     <td>/setXP 1000</td>
   </tr>
-
-
+  <tr>
+    <td>/train</td>
+    <td>Train up one level.</td>
+    <td>/train</td>
+  </tr>
   <tr>
     <td>/updateChar, /charUpdate, /save</td>
     <td>Updates character information in the database.</td>
