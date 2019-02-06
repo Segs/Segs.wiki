@@ -3,7 +3,7 @@ This page aims to be definitive, but due to the quickly changing nature of this 
 
 ### Wishlist and Features to Complete
 Please reference our Issue Queue for a list of the latest enhancements and bugs. Here are some useful links:
-- [[Meta] Future Server Features (and Opcodes to implement) #519](https://github.com/Segs/Segs/issues/519)
+- [[Meta] Future Server Features (and Opcodes to implement) #706](https://github.com/Segs/Segs/issues/706)
 - [Issues labeled `bug`](https://github.com/Segs/Segs/labels/bug)
 - [Issues labeled `good first issue`](https://github.com/Segs/Segs/labels/good%20first%20issue)
 - [Issues labeled `enhancement`](https://github.com/Segs/Segs/labels/enhancement)
@@ -23,6 +23,12 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 #### Tailor and Multiple Costumes -- Implemented in: #658
 - [x] Tailor Window (pkt 88)
 - [x] Multiple Costumes and Costume Slots
+
+#### Supergroup -- Implemented in: [#549](https://github.com/Segs/Segs/pull/549) [_In Progress_]
+- [x] Supergroup Offer (pkt 29)
+- [x] Supergroup Create (pkt 30)
+- [x] Supergroup Costume (pkt 31)
+- [x] Register Supergroup (pkt 74)
 
 ## Features of [v0.6 Outbreak](https://github.com/Segs/Segs/releases/latest)
 [Complete Feature List](https://github.com/Segs/Segs/milestone/9?closed=1)
