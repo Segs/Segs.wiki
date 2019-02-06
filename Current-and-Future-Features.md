@@ -11,16 +11,16 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 
 ## Current Features of [v0.7 TBD](https://github.com/Segs/Segs/milestone/10) 
 [Complete Feature List](https://github.com/Segs/Segs/milestone/10?closed=1)
-- [x] Blimps, Monorails, Cars, and Pedestrians #74 -- for now we can spawn them, and worry about making them move later. - Implemented in: #683
+- [x] Blimps, Monorails, Cars, and Pedestrians #74 -- for now we can spawn them, and worry about making them move later. - Implemented in: [#683](https://github.com/Segs/Segs/pull/683)
 - [x] Additional Lua hooks 
 - [x] Further code cleanups and optimizations
 
-#### Clues and Souvenirs -- Implemented in: #680 
+#### Clues and Souvenirs -- Implemented in: [#680](https://github.com/Segs/Segs/pull/680)
 - [x] Clue List (pkt 70)
 - [x] Souvenir/Clue Headers (pkt 71)
 - [x] Souvenir/Clue Details (pkt 72)
 
-#### Tailor and Multiple Costumes -- Implemented in: #658
+#### Tailor and Multiple Costumes -- Implemented in: [#658](https://github.com/Segs/Segs/pull/658)
 - [x] Tailor Window (pkt 88)
 - [x] Multiple Costumes and Costume Slots
 
@@ -44,13 +44,13 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [x] Improvements to movement
 - [x] Improvements to SEGSAdmin
 - [x] Emails (partially)
-- [x] Zone Transfers -- Implemented in #527 
-- [x] Door Message (packet 16) -- Implemented in #562 
-- [x] TimeUpdate (pkt 48) -- Implemented in: #581 
-- [x] Dead No Gurney message (pkt 51) -- Implemented in #531
-- [x] Enable Control Log (pkt 60) -- Implemented in: #581 
-- [x] Show owned Buffs under HP -- Implemented in: #598
-- [x] Send Waypoint (packet 23) -- Implemented in: #596
+- [x] Zone Transfers -- Implemented in [#527](https://github.com/Segs/Segs/pull/527) 
+- [x] Door Message (packet 16) -- Implemented in [#562](https://github.com/Segs/Segs/pull/562) 
+- [x] TimeUpdate (pkt 48) -- Implemented in: [#581](https://github.com/Segs/Segs/pull/581) 
+- [x] Dead No Gurney message (pkt 51) -- Implemented in [#531](https://github.com/Segs/Segs/pull/531)
+- [x] Enable Control Log (pkt 60) -- Implemented in: [#581](https://github.com/Segs/Segs/pull/581) 
+- [x] Show owned Buffs under HP -- Implemented in: [#598](https://github.com/Segs/Segs/pull/598)
+- [x] Send Waypoint (packet 23) -- Implemented in: [#596](https://github.com/Segs/Segs/pull/596)
 - [x] Added: GameData now loads up fx infos
 - [x] Added: FxInfos are properly recorded in indexed string table ( client requires the string index to produce power effects )
 - [x] Fixed: binConverter output is less verbose for serialized QByteArray strings
@@ -59,19 +59,19 @@ Please reference our Issue Queue for a list of the latest enhancements and bugs.
 - [x] Additional Lua hooks
 - [x] Lots of code cleanups and optimizations
 
-#### FaceEntity/Location -- Implemented in #537
+#### FaceEntity/Location -- Implemented in [#537](https://github.com/Segs/Segs/pull/537)
 - [x] Face Entity (pkt 54)
 - [x] Face Location (pkt 55)
 
-#### Browser -- Implemented in: #571
+#### Browser -- Implemented in: [#571](https://github.com/Segs/Segs/pull/571)
 - [x] Browser Text (pkt 76)
 - [x] Browser Close (pkt 77) 
 
-#### Door Animations -- Implemented in: #636
+#### Door Animations -- Implemented in: [#636](https://github.com/Segs/Segs/pull/636)
 - [x] Door Animation Start (pkt 52)
 - [x] Door Animation Exit (pkt 53)
 
-#### Trade  -- Implemented in: #521
+#### Trade  -- Implemented in: [#521](https://github.com/Segs/Segs/pull/521)
 Trade between players of enhancements, inspirations and inf! 
 - [x] Trade Offer (pkt 32)
 - [x] Trade Init (pkt 33)
@@ -79,17 +79,17 @@ Trade between players of enhancements, inspirations and inf!
 - [x] Trade Update (pkt 35)
 - [x] Trade Success (pkt 36)
 
-#### Contact Dialogs  -- Implemented in: #594 
+#### Contact Dialogs  -- Implemented in: [#594](https://github.com/Segs/Segs/pull/594) 
 - [x] Contact Dialog (pkt 39)
 - [x] Contact Dialog Close (pkt 40)
 - [x] Contact Dialog OK (pkt 41)
 - [x] Contact Dialog Yes/No (pkt 42)
 
-#### Contact List -- Implemented in: #643
+#### Contact List -- Implemented in: [#643](https://github.com/Segs/Segs/pull/643)
 - [x] Contact List (pkt 43)
 - [x] Contact Select (pkt 44)
 
-#### Tasks -- Implemented in: #643
+#### Tasks -- Implemented in: [#643](https://github.com/Segs/Segs/pull/643)
 - [x] Task Status List (pkt 45)
 - [x] Task Select (pkt 46)
 - [x] Task Status List Remove Teammates (pkt 47)
