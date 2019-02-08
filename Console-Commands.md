@@ -13,21 +13,81 @@ For any command with [value] listed, replace with the value you want. The bracke
     <th>Access Level</th>
   </tr>
   <tr>
-    <td>/script</td>
-    <td>Runs the specific script.</td>
-    <td>unknown</td>
-    <td>Admin(9)</th>
-  </tr>
-  <tr>
-    <td>/dialog, /dlg [string]</td>
+    <td>/dialog [string], /dlg [string]</td>
     <td>Opens a dialog box with the specific string.</td>
     <td>/dlg Hello World!</td>
     <td>Admin(9)</th>
   </tr>
   <tr>
-    <td>/infoMessage, /imsg [value] [string]</td>
+    <td>/hasControlID</td>
+    <td>Force the server to acknowledge input IDs (toggle).</td>
+    <td>/hasControlID</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/fullUpdate</td>
+    <td>Full update (toggle).</td>
+    <td>/fullUpdate</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/infoMessage [value] [string], /imsg [value] [string]</td>
     <td>Sends an information message into chat (global). Value must be between 1 and 16 (inclusively) and changes the appearance of the message. The command will state 1 and 21, but 17-21 do not seem to have any effect.</td>
     <td>/imsg 1 Server restart in 5 minutes.</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/script [target]</td>
+    <td>Runs the specified script.</td>
+    <td>unknown</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/updateID [value]</td>
+    <td>Update ID.</td>
+    <td>/updateID 1</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/friendsDump, /friendsDebug</td>
+    <td>Output friendlist info to console.</td>
+    <td>/friendsDump</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/guiDump, /guiDebug</td>
+    <td>Output GUI settings to console.</td>
+    <td>/guiDump</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/keybindDump, /keybindDebug</td>
+    <td>Output keybind settings to console.</td>
+    <td>/keybindDump</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/toggleLogging [value], /log [value]</td>
+    <td>Modify log categories (e.g. input, teams, etc.)</td>
+    <td>unknown values accepted</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/teamDump, /teamDebug</td>
+    <td>Output team settings to console.</td>
+    <td>/teamDump</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/settingsDump, /settingsDebug</td>
+    <td>Output settings.cfg to console.</td>
+    <td>/settingsDump</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
+    <td>/inter</td>
+    <td>Toggle interpolation (may cause crashes).</td>
+    <td>/inter</td>
     <td>Admin(9)</th>
   </tr>
 </table>
@@ -83,15 +143,21 @@ For any command with [value] listed, replace with the value you want. The bracke
     <td>Admin(9)</th>
   </tr>
   <tr>
-    <td>/setCustomTitles</td>
-    <td>Set your titles manually.</td>
-    <td>unknown</td>
+    <td>/setCustomTitles "generic title" "origin title" "special title"</td>
+    <td>Sets all three titles manually.</td>
+    <td>/setCustomTitles "Styled" "Obscene" "Contest Winner"</td>
     <td>Player(1)</th>
   </tr>
   <tr>
-    <td>/setSpecialTitle</td>
-    <td>Set your Special title.</td>
-    <td>unknown</td>
+    <td>/setTitles, /title</td>
+    <td>Opens the title selection window.</td>
+    <td>/title</td>
+    <td>Player(1)</th>
+  </tr>
+  <tr>
+    <td>/setSpecialTitle "special title"</td>
+    <td>Sets your Special (third, yellow) title.</td>
+    <td>/setSpecialTitle "Contest Winner"</td>
     <td>Player(1)</th>
   </tr>
   <tr>
@@ -183,3 +249,57 @@ For any command with [value] listed, replace with the value you want. The bracke
     <td>Admin(9)</th>
   </tr>
 </table>
+
+### Team
+<table>
+  <tr>
+    <th>Command</th>
+    <th>Description</th>
+    <th>Example</th>
+    <th>Access Level</th>
+  </tr>
+  <tr>
+    <td>/kick [player], /k [player]</td>
+    <td>Kick player from team.</td>
+    <td>/k broxen</td>
+    <td>Player(1)</th>
+  </tr>
+  <tr>
+    <td>/invite [player], /i [player]</td>
+    <td>Invite player to team.</td>
+    <td>/i kezlyr</td>
+    <td>Player(1)</th>
+  </tr>
+  <tr>
+    <td>/leaveteam</td>
+    <td>Leave the team you're currently on.</td>
+    <td>/leaveteam</td>
+    <td>Player(1)</th>
+  </tr>
+  <tr>
+    <td>/makeleader [player], /ml [player]</td>
+    <td>Make another player team leader (only usable by current team leader).</td>
+    <td>/ml mattes</td>
+    <td>Player(1)</th>
+  </tr>
+  <tr>
+    <td>/findmember</td>
+    <td>Open looking for group (lfg) window (UI?).</td>
+    <td>/findmember</td>
+    <td>Player(1)</th>
+  </tr>
+  <tr>
+    <td>/lfg</td>
+    <td>Toggle looking for group (lfg) status.</td>
+    <td>/lfg</td>
+    <td>Player(1)</th>
+  </tr>
+  <tr>
+    <td>/setTeam [value], /setTeamID [value]</td>
+    <td>Set the ID for your team.</td>
+    <td>/setTeam 1</td>
+    <td>Admin(9)</th>
+  </tr>
+</table>
+
+### User Interface
