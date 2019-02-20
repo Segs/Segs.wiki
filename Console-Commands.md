@@ -101,6 +101,12 @@ For any command with [value] listed, replace with the value you want. The bracke
     <th>Access Level</th>
   </tr>
   <tr>
+    <td>/addboost [name] [level]</td>
+    <td>Gives you an enhancement of stated type and level. [level] is optional.</td>
+    <td>/addboost generic_damage 5</td>
+    <td>Admin(9)</th>
+  </tr>
+  <tr>
     <td>/setDebt [value]</td>
     <td>Sets your Debt to the stated value.</td>
     <td>/setDebt 1000</td>
