@@ -103,7 +103,7 @@ For any command with [value] listed, replace with the value you want. The bracke
   <tr>
     <td>/addboost [name] [level]</td>
     <td>Gives you an enhancement of stated type and level. [level] is optional.</td>
-    <td>/addboost generic_damage 5</td>
+    <td>/addboost generic_damage 5 /addboost mutation_accuracy</td>
     <td>Admin(9)</th>
   </tr>
   <tr>
