@@ -3,6 +3,6 @@ The _*MapServer*_ handles loading and caching map data residing on disk. It is r
 
 _*MapServers*_ will be most CPU-intensive parts of the system, as they will handle the most data. We probably will follow Cryptic's lead, and will not store map entities in any form of hard storage. The only time _*MapServer*_ will need to access a Database is when it starts up, to read all relevant information, and when it deems that given [[ClientAvatar]] object needs to be serialized to hard storage.
 
-[[MapInstance]]
-[[World]]
+* [[MapInstance]]
+* [[World]]
 
