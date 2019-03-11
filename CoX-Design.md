@@ -1,3 +1,8 @@
+## Main Servers and their parts
+[[AuthServer]]
+[[GameServer]]
+[[MapServer]]
+
 * [[Requirements]] - What do we want to achieve with our little alternate universe simulator?
 * [[Planning]] - Here we'll try to come up with our Master Plan of Global Domination (schedule, thoughts about QA, project administration, coding policy etc.)
 * [[Design]] - Da goods.
