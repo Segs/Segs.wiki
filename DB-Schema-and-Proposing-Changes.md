@@ -11,7 +11,7 @@ As a rule, SEGS attempts to use scripts for configuration and server-side data w
 The current database schema is version 7. SEGS is using [dbdesigner.net](http://dbdesigner.net) to cooperatively work on database schema changes. We have a limited number of available shares for dbdesigner, so proposed changes to schemas should be made by creating a [new GitHub issue](https://github.com/Segs/Segs/issues/new), describing your changes, and submitting those changes in the appropriate database scripts in [`Projects/CoX/Data/`](https://github.com/Segs/Segs/tree/master/Projects/CoX/Data)
 
 ### `segs` database
-[![segs database](http://doxy.segs.io/images/dbschema/segs_dbschema.png?ver=1)](http://doxy.segs.io/images/dbschema/segs_dbschema.png)
+![SEGS - segs database](https://user-images.githubusercontent.com/10159505/189572984-52b632d1-1890-4100-a9b1-13f1a2532532.png)
 
 ### `segs_game` database
-[![segs_game database](http://doxy.segs.io/images/dbschema/segs_game_dbschema.png?ver=7)](http://doxy.segs.io/images/dbschema/segs_game_dbschema.png)
+![SEGS - segs_game database](https://user-images.githubusercontent.com/10159505/189572981-861815fb-89f1-4860-9258-9609f8757c42.png)
